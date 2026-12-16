@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="293.333" height="212" viewBox="0 0 293.333 212" role="img" aria-label="BUILD: AI agents. Tool calling, RAG and streaming agents for founders."><title>BUILD: AI agents. Tool calling, RAG and streaming agents for founders.</title><style>
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+@keyframes nudge{0%,100%{transform:none}50%{transform:translate(3px,-3px)}}
+@keyframes sheen{0%{transform:translateX(-240px) skewX(-18deg)}25%,100%{transform:translateX(420px) skewX(-18deg)}}
+@keyframes tilein{0%{opacity:0;transform:translateY(40px)}100%{opacity:1;transform:none}}
+.r{opacity:0;animation:rise .75s cubic-bezier(.2,.7,.2,1) both;transform-box:fill-box}
+.f{opacity:0;animation:fade .85s ease-out both}
+.g{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .75s cubic-bezier(.2,.7,.2,1) both}
+.p{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .35s ease-out both}
+.live{animation:pulse 1.7s ease-in-out infinite}
+.nu{transform-box:fill-box;animation:nudge 1.8s ease-in-out infinite}
+.sh{animation:sheen 5.5s ease-in-out infinite}
+.ti{opacity:0;transform-box:fill-box;animation:tilein .7s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion: reduce){
+  .r,.f,.g,.p,.live,.nu,.ti{animation:none!important;opacity:1!important;transform:none!important}
+  .sh{display:none}
+}
+.r,.f,.g,.p,.live,.nu,.ti{animation:none!important;opacity:1!important;transform:none!important}.sh{display:none}</style>
+<defs>
+  <clipPath id="card"><rect width="285.3333333333333" height="200" rx="14"/></clipPath>
+  <linearGradient id="gl" x1="0" x2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".18"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<g class="ti" style="animation-delay:0.20s">
+  <g clip-path="url(#card)">
+    <rect width="285.3333333333333" height="200" fill="#1a1f2b"/>
+    <rect class="sh" style="animation-delay:1.40s" x="0" y="-20" width="80" height="240" fill="url(#gl)"/>
+  </g>
+  <text class="f" style="animation-delay:0.40s" x="22" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.4" fill="#e4ded7">BUILD</text>
+  <text class="r" style="animation-delay:0.50s" x="22" y="100" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="700" font-size="40" fill="#e4ded7">AI <tspan font-style="italic" font-weight="500" font-size="28">agents</tspan></text>
+  <text class="r" style="animation-delay:0.75s" x="22" y="140" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#e4ded7" opacity=".9">Tool calling, RAG and streaming</text><text class="r" style="animation-delay:0.83s" x="22" y="160" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#e4ded7" opacity=".9">agents for founders.</text>
+</g>
+</svg>
