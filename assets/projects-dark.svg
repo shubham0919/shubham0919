@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<style>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+.float { animation: float 6s ease-in-out infinite; }
+@keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+.spin { animation: spin 26s linear infinite; transform-origin: center; transform-box: fill-box; }
+@keyframes spin { to { transform: rotate(360deg) } }
+.pulse { animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+.twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+@keyframes twinkle { 0%,100% { opacity: .25 } 50% { opacity: .95 } }
+.dash { stroke-dasharray: 5 9; animation: dash 14s linear infinite; }
+@keyframes dash { to { stroke-dashoffset: -220 } }
+</style>
+
+
+<defs>
+  <linearGradient id="bgp" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#111827"/>
+    <stop offset="100%" stop-color="#0F172A"/>
+  </linearGradient>
+  <linearGradient id="accentp" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#0F766E" stop-opacity="0"/>
+    <stop offset="35%" stop-color="#2DD4BF"/>
+    <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.45"/>
+  </linearGradient>
+  <radialGradient id="glowp" cx="85%" cy="20%" r="50%">
+    <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+    <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.1"/>
+    <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="gridp" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="rgba(148,163,184,0.08)" stroke-width="1"/>
+  </pattern>
+  <filter id="shp" x="-8%" y="-12%" width="116%" height="130%">
+    <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#000" flood-opacity="0.4"/>
+  </filter>
+</defs>
+<rect width="1200" height="520" rx="28" fill="url(#bgp)" stroke="#1E293B" stroke-width="1.5" filter="url(#shp)"/>
+<rect width="1200" height="520" rx="28" fill="url(#glowp)"/>
+<rect width="1200" height="520" rx="28" fill="url(#gridp)" opacity=".85"/>
+<rect x="2" y="2" width="1196" height="3" rx="2" fill="url(#accentp)"/>
+
+<text x="48" y="56" fill="#2DD4BF" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.16em">SELECTED WORK</text>
+<text x="48" y="84" fill="#94A3B8" font-size="16">Production systems across AI agents, WebGL, and OCR</text>
+
+      <g transform="translate(48,100)">
+        <rect width="540" height="170" rx="20" fill="#111827" stroke="#1E293B"/>
+        <rect x="0" y="0" width="6" height="170" rx="3" fill="#2DD4BF"/>
+        <text x="28" y="44" fill="#F1F5F9" font-size="22" font-weight="700">Conversational Booking Agent</text>
+        <text x="28" y="78" fill="#94A3B8" font-size="15">Books vessels &amp; returns live status in-chat via tool</text><text x="28" y="102" fill="#94A3B8" font-size="15">calling, RAG, and memory.</text>
+        <text x="28" y="142" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">OpenAI · Anthropic · Node.js · RAG</text>
+      </g>
+      <g transform="translate(608,100)">
+        <rect width="540" height="170" rx="20" fill="#111827" stroke="#1E293B"/>
+        <rect x="0" y="0" width="6" height="170" rx="3" fill="#2DD4BF"/>
+        <text x="28" y="44" fill="#F1F5F9" font-size="22" font-weight="700">3D Jewellery Configurator</text>
+        <text x="28" y="78" fill="#94A3B8" font-size="15">Production WebGL builder for a US retailer's</text><text x="28" y="102" fill="#94A3B8" font-size="15">storefront — thousands of shoppers daily.</text>
+        <text x="28" y="142" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Three.js · React · Tauri · Rust</text>
+      </g>
+      <g transform="translate(48,290)">
+        <rect width="540" height="170" rx="20" fill="#111827" stroke="#1E293B"/>
+        <rect x="0" y="0" width="6" height="170" rx="3" fill="#2DD4BF"/>
+        <text x="28" y="44" fill="#F1F5F9" font-size="22" font-weight="700">Ring Try-On (WebAR)</text>
+        <text x="28" y="78" fill="#94A3B8" font-size="15">Browser AR to visualise rings on your hand —</text><text x="28" y="102" fill="#94A3B8" font-size="15">gesture-ready prototype.</text>
+        <text x="28" y="142" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">WebAR · Three.js</text>
+      </g>
+      <g transform="translate(608,290)">
+        <rect width="540" height="170" rx="20" fill="#111827" stroke="#1E293B"/>
+        <rect x="0" y="0" width="6" height="170" rx="3" fill="#2DD4BF"/>
+        <text x="28" y="44" fill="#F1F5F9" font-size="22" font-weight="700">Receipt AI</text>
+        <text x="28" y="78" fill="#94A3B8" font-size="15">OCR pipeline: 1,000+ receipts/mo with automated JSON</text><text x="28" y="102" fill="#94A3B8" font-size="15">export at ~95% accuracy.</text>
+        <text x="28" y="142" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Node.js · OCR</text>
+      </g>
+</svg>

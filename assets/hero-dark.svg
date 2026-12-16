@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<style>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+.float { animation: float 6s ease-in-out infinite; }
+@keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+.spin { animation: spin 26s linear infinite; transform-origin: center; transform-box: fill-box; }
+@keyframes spin { to { transform: rotate(360deg) } }
+.pulse { animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+.twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+@keyframes twinkle { 0%,100% { opacity: .25 } 50% { opacity: .95 } }
+.dash { stroke-dasharray: 5 9; animation: dash 14s linear infinite; }
+@keyframes dash { to { stroke-dashoffset: -220 } }
+</style>
+
+
+<defs>
+  <linearGradient id="bgh" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#111827"/>
+    <stop offset="100%" stop-color="#0F172A"/>
+  </linearGradient>
+  <linearGradient id="accenth" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#0F766E" stop-opacity="0"/>
+    <stop offset="35%" stop-color="#2DD4BF"/>
+    <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.45"/>
+  </linearGradient>
+  <radialGradient id="glowh" cx="85%" cy="20%" r="50%">
+    <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+    <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.1"/>
+    <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="gridh" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="rgba(148,163,184,0.08)" stroke-width="1"/>
+  </pattern>
+  <filter id="shh" x="-8%" y="-12%" width="116%" height="130%">
+    <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#000" flood-opacity="0.4"/>
+  </filter>
+</defs>
+<rect width="1200" height="460" rx="28" fill="url(#bgh)" stroke="#1E293B" stroke-width="1.5" filter="url(#shh)"/>
+<rect width="1200" height="460" rx="28" fill="url(#glowh)"/>
+<rect width="1200" height="460" rx="28" fill="url(#gridh)" opacity=".85"/>
+<rect x="2" y="2" width="1196" height="3" rx="2" fill="url(#accenth)"/>
+
+<g>
+  <text x="64" y="78" fill="#2DD4BF" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.16em">FULL STACK DEVELOPER</text>
+  <text x="64" y="168" fill="#F1F5F9" font-size="64" font-weight="750" letter-spacing="-0.03em">Shubham Sonwane</text>
+  <text x="64" y="220" fill="#94A3B8" font-size="26" font-weight="600">Full Stack · AI Agents · Real-Time 3D</text>
+  <text x="64" y="268" fill="#64748B" font-size="18">Node.js · TypeScript · Next.js — shipping production systems for founders worldwide.</text>
+  <g transform="translate(64,310)">
+    <rect width="360" height="44" rx="22" fill="#0F1C24" stroke="#1F3A3A"/>
+    <circle cx="22" cy="22" r="5" fill="#2DD4BF" class="pulse"/>
+    <text x="40" y="28" fill="#2DD4BF" font-size="15" font-weight="650">Available for contract · remote worldwide</text>
+  </g>
+</g>
+
+<g transform="translate(980,210) scale(1.15)" class="float">
+  <g class="spin" style="transform-origin:0px 0px">
+    <circle r="78" fill="none" stroke="#2DD4BF" stroke-width="1.4" opacity=".45" class="dash"/>
+    <circle r="48" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity=".55"/>
+    <path d="M0 -58 L50 -18 L31 50 L-31 50 L-50 -18 Z" fill="none" stroke="#2DD4BF" stroke-width="1.8" opacity=".85"/>
+    <circle cx="0" cy="-58" r="4" fill="#2DD4BF"/>
+    <circle cx="50" cy="-18" r="3.2" fill="#38BDF8"/>
+    <circle cx="31" cy="50" r="3.2" fill="#2DD4BF"/>
+    <circle cx="-31" cy="50" r="3.2" fill="#38BDF8"/>
+    <circle cx="-50" cy="-18" r="3.2" fill="#2DD4BF"/>
+    <circle r="5" fill="#F1F5F9"/>
+    <line x1="0" y1="-58" x2="0" y2="0" stroke="#2DD4BF" stroke-width="1" opacity=".5"/>
+    <line x1="50" y1="-18" x2="0" y2="0" stroke="#2DD4BF" stroke-width="1" opacity=".4"/>
+    <line x1="-50" y1="-18" x2="0" y2="0" stroke="#2DD4BF" stroke-width="1" opacity=".4"/>
+  </g>
+  <circle cx="100.0" cy="0.0" r="2.4" fill="#2DD4BF" class="twinkle"/><circle cx="50.0" cy="86.6" r="2.4" fill="#2DD4BF" class="twinkle"/><circle cx="-50.0" cy="86.6" r="2.4" fill="#2DD4BF" class="twinkle"/><circle cx="-100.0" cy="0.0" r="2.4" fill="#2DD4BF" class="twinkle"/><circle cx="-50.0" cy="-86.6" r="2.4" fill="#2DD4BF" class="twinkle"/><circle cx="50.0" cy="-86.6" r="2.4" fill="#2DD4BF" class="twinkle"/>
+</g>
+</svg>
