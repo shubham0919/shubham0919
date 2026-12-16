@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880.000" height="332" viewBox="0 0 880.000 332" role="img" aria-label="Shubham Sonwane. Full stack engineer. I build AI agents, production web apps and real-time 3D."><title>Shubham Sonwane. Full stack engineer. I build AI agents, production web apps and real-time 3D.</title><style>
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+@keyframes nudge{0%,100%{transform:none}50%{transform:translate(3px,-3px)}}
+@keyframes sheen{0%{transform:translateX(-240px) skewX(-18deg)}25%,100%{transform:translateX(420px) skewX(-18deg)}}
+@keyframes tilein{0%{opacity:0;transform:translateY(40px)}100%{opacity:1;transform:none}}
+.r{opacity:0;animation:rise .75s cubic-bezier(.2,.7,.2,1) both;transform-box:fill-box}
+.f{opacity:0;animation:fade .85s ease-out both}
+.g{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .75s cubic-bezier(.2,.7,.2,1) both}
+.p{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .35s ease-out both}
+.live{animation:pulse 1.7s ease-in-out infinite}
+.nu{transform-box:fill-box;animation:nudge 1.8s ease-in-out infinite}
+.sh{animation:sheen 5.5s ease-in-out infinite}
+.ti{opacity:0;transform-box:fill-box;animation:tilein .7s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion: reduce){
+  .r,.f,.g,.p,.live,.nu,.ti{animation:none!important;opacity:1!important;transform:none!important}
+  .sh{display:none}
+}
+.r,.f,.g,.p,.live,.nu,.ti{animation:none!important;opacity:1!important;transform:none!important}.sh{display:none}</style>
+<defs>
+  <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="700" y2="0">
+    <stop offset="0" stop-color="#e4ded7"/>
+    <stop offset=".45" stop-color="#e4ded7"/>
+    <stop offset=".5" stop-color="#ffffff"/>
+    <stop offset=".55" stop-color="#e4ded7"/>
+    <stop offset="1" stop-color="#e4ded7"/>
+    <animateTransform attributeName="gradientTransform" type="translate"
+      values="-700 0;700 0;700 0" keyTimes="0;.5;1" dur="8s" begin="1.2s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e4ded7" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#e4ded7" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#e4ded7" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect width="880" height="320" rx="14" fill="#0E1016"/>
+<rect x="2" y="2" width="876" height="2" rx="1" fill="url(#edge)"/>
+<g class="f" style="animation-delay:0.00s">
+  <rect class="live" x="48" y="48" width="8" height="8" rx="2" fill="#e4ded7"/>
+  <text x="66" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.4" fill="#95979D">FULL STACK ENGINEER</text>
+</g>
+<text class="r" style="animation-delay:0.12s" x="44" y="130" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="700" font-size="54" letter-spacing="-1.4" fill="url(#shine)">Shubham Sonwane</text>
+<g class="r" style="animation-delay:0.35s">
+  <text x="48" y="188" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" fill="#c8c4bc">I build AI agents, production web apps</text><text x="48" y="216" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" fill="#c8c4bc">and real-time 3D.</text>
+</g>
+<g class="f" style="animation-delay:0.65s">
+  <text x="48" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#e4ded7">shubham-sonwane.vercel.app</text>
+  <text class="nu" x="268" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#e4ded7">&#8599;</text>
+</g>
+</svg>

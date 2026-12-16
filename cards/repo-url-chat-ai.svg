@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="293.333" height="188" viewBox="0 0 293.333 188" role="img" aria-label="url-chat-ai: Chat with any URL — retrieve, reason, and answer from the page."><title>url-chat-ai: Chat with any URL — retrieve, reason, and answer from the page.</title><style>
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+@keyframes nudge{0%,100%{transform:none}50%{transform:translate(3px,-3px)}}
+@keyframes sheen{0%{transform:translateX(-240px) skewX(-18deg)}25%,100%{transform:translateX(420px) skewX(-18deg)}}
+@keyframes tilein{0%{opacity:0;transform:translateY(40px)}100%{opacity:1;transform:none}}
+.r{opacity:0;animation:rise .75s cubic-bezier(.2,.7,.2,1) both;transform-box:fill-box}
+.f{opacity:0;animation:fade .85s ease-out both}
+.g{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .75s cubic-bezier(.2,.7,.2,1) both}
+.p{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .35s ease-out both}
+.live{animation:pulse 1.7s ease-in-out infinite}
+.nu{transform-box:fill-box;animation:nudge 1.8s ease-in-out infinite}
+.sh{animation:sheen 5.5s ease-in-out infinite}
+.ti{opacity:0;transform-box:fill-box;animation:tilein .7s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion: reduce){
+  .r,.f,.g,.p,.live,.nu,.ti{animation:none!important;opacity:1!important;transform:none!important}
+  .sh{display:none}
+}
+.r,.f,.g,.p,.live,.nu,.ti{animation:none!important;opacity:1!important;transform:none!important}.sh{display:none}</style><g transform="translate(4.000 0)">
+<rect width="285.3333333333333" height="176" rx="14" fill="#0E1016"/>
+<g class="r" style="animation-delay:0.25s">
+  <rect x="22" y="28" width="8" height="8" rx="2" fill="#a89a8c"/>
+  <text x="38" y="37" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="600" font-size="16" fill="#e4ded7">url-chat-ai</text>
+  <text x="22" y="70" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#c8c4bc">Chat with any URL — retrieve,</text><text x="22" y="90" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#c8c4bc">reason, and answer from the</text><text x="22" y="110" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#c8c4bc">page.</text>
+  <text x="22" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#95979D">TypeScript  ·  public</text>
+</g>
+</g></svg>
