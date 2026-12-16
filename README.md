@@ -3,67 +3,67 @@
 
 <p align="center">
 <picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/hero-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-m-dark.svg" />
-  <img src="./assets/hero-m-light.svg" width="100%" alt="Shubham Sonwane: Full Stack Developer · AI Agents · Real-Time 3D. Node.js, TypeScript, Next.js. Available for contract work worldwide. Animated wireframe 3D node graph." />
+  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/hero-dark.svg" />
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/hero-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/hero-m-dark.svg" />
+  <img src="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/hero-m-light.svg" width="100%" alt="Shubham Sonwane: Full Stack Developer · AI Agents · Real-Time 3D. Node.js, TypeScript, Next.js. Available for contract work worldwide. Animated wireframe 3D node graph." />
 </picture>
 </p>
 
 <p align="center">
 <picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/impact-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-m-dark.svg" />
-  <img src="./assets/impact-m-light.svg" width="100%" alt="Impact: ~60% faster renders after Tauri rewrite, p95 latency down ~40%, 500+ production users on M84, 1,000+ receipts per month at ~95% OCR accuracy, 15+ freelance projects, releases from multi-day to same-day." />
+  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/impact-dark.svg" />
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/impact-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/impact-m-dark.svg" />
+  <img src="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/impact-m-light.svg" width="100%" alt="Impact: ~60% faster renders after Tauri rewrite, p95 latency down ~40%, 500+ production users on M84, 1,000+ receipts per month at ~95% OCR accuracy, 15+ freelance projects, releases from multi-day to same-day." />
 </picture>
 </p>
 
 <p align="center">
 <picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/how-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/how-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/how-m-dark.svg" />
-  <img src="./assets/how-m-light.svg" width="100%" alt="How I work: 1 Scope with founders. 2 Architect the system. 3 Ship the product. 4 Deploy end-to-end — no PM or platform team layer." />
+  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/how-dark.svg" />
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/how-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/how-m-dark.svg" />
+  <img src="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/how-m-light.svg" width="100%" alt="How I work: 1 Scope with founders. 2 Architect the system. 3 Ship the product. 4 Deploy end-to-end — no PM or platform team layer." />
 </picture>
 </p>
 
 <p align="center">
 <a href="https://shubham-sonwane.vercel.app">
 <picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/projects-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-m-dark.svg" />
-  <img src="./assets/projects-m-light.svg" width="100%" alt="Selected work: Conversational Booking Agent, 3D Jewellery Configurator for a US retailer storefront, Ring Try-On WebAR, Receipt AI OCR pipeline." />
+  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/projects-dark.svg" />
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/projects-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/projects-m-dark.svg" />
+  <img src="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/projects-m-light.svg" width="100%" alt="Selected work: Conversational Booking Agent, 3D Jewellery Configurator for a US retailer storefront, Ring Try-On WebAR, Receipt AI OCR pipeline." />
 </picture>
 </a>
 </p>
 
 <p align="center">
 <picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/experience-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/experience-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-m-dark.svg" />
-  <img src="./assets/experience-m-light.svg" width="100%" alt="Experience timeline: Independent contractor for US and Italy clients; Full Stack at SeePossible; Full Stack at Avinashi Group; Backend Node.js at Artoon Solutions; Freelance on Upwork." />
+  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/experience-dark.svg" />
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/experience-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/experience-m-dark.svg" />
+  <img src="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/experience-m-light.svg" width="100%" alt="Experience timeline: Independent contractor for US and Italy clients; Full Stack at SeePossible; Full Stack at Avinashi Group; Backend Node.js at Artoon Solutions; Freelance on Upwork." />
 </picture>
 </p>
 
 <p align="center">
 <picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/stack-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-m-dark.svg" />
-  <img src="./assets/stack-m-light.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, Rust, SQL; React, Next.js, Three.js, Tailwind, WebAR; Node.js, Fastify, Express, NestJS, GraphQL; PostgreSQL, MongoDB, Redis, Supabase, Prisma; OpenAI, Anthropic, RAG, tool calling, streaming; Docker, CI/CD, Cloudflare, Azure, Tauri." />
+  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/stack-dark.svg" />
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/stack-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/stack-m-dark.svg" />
+  <img src="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/stack-m-light.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, Rust, SQL; React, Next.js, Three.js, Tailwind, WebAR; Node.js, Fastify, Express, NestJS, GraphQL; PostgreSQL, MongoDB, Redis, Supabase, Prisma; OpenAI, Anthropic, RAG, tool calling, streaming; Docker, CI/CD, Cloudflare, Azure, Tauri." />
 </picture>
 </p>
 
 <p align="center">
 <a href="https://linkedin.com/in/shubham-sonwane">
 <picture>
-  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/connect-dark.svg" />
-  <source media="(min-width: 700px)" srcset="./assets/connect-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-m-dark.svg" />
-  <img src="./assets/connect-m-light.svg" width="100%" alt="Let's connect: Available for contract work worldwide. Portfolio, LinkedIn, and email sonwanes045@gmail.com. IST with CET and US Eastern overlap." />
+  <source media="(min-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/connect-dark.svg" />
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/connect-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/connect-m-dark.svg" />
+  <img src="https://raw.githubusercontent.com/shubham0919/shubham0919/f7280612113512b66c85b2f7c057f86235e7a242/assets/connect-m-light.svg" width="100%" alt="Let's connect: Available for contract work worldwide. Portfolio, LinkedIn, and email sonwanes045@gmail.com. IST with CET and US Eastern overlap." />
 </picture>
 </a>
 </p>
