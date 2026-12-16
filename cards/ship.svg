@@ -19,7 +19,7 @@
   .r,.f,.g,.p,.live,.nu,.ti{animation:none!important;opacity:1!important;transform:none!important}
   .sh{display:none}
 }
-.r,.f,.g,.p,.live,.nu,.ti{animation:none!important;opacity:1!important;transform:none!important}.sh{display:none}</style><g transform="translate(4.000 0)">
+</style><g transform="translate(4.000 0)">
 <defs>
   <clipPath id="card"><rect width="285.3333333333333" height="200" rx="14"/></clipPath>
   <linearGradient id="gl" x1="0" x2="1">

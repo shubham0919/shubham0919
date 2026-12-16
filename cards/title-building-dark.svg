@@ -19,4 +19,4 @@
   .r,.f,.g,.p,.live,.nu,.ti{animation:none!important;opacity:1!important;transform:none!important}
   .sh{display:none}
 }
-.r,.f,.g,.p,.live,.nu,.ti{animation:none!important;opacity:1!important;transform:none!important}.sh{display:none}</style><text class="r" style="animation-delay:0.20s" x="2" y="44" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="600" font-size="28" fill="#e4ded7">What I'm <tspan font-style="italic">building</tspan></text></svg>
+</style><text class="r" style="animation-delay:0.20s" x="2" y="44" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="600" font-size="28" fill="#e4ded7">What I'm <tspan font-style="italic">building</tspan></text></svg>

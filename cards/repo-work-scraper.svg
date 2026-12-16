@@ -19,7 +19,7 @@
   .r,.f,.g,.p,.live,.nu,.ti{animation:none!important;opacity:1!important;transform:none!important}
   .sh{display:none}
 }
-.r,.f,.g,.p,.live,.nu,.ti{animation:none!important;opacity:1!important;transform:none!important}.sh{display:none}</style><g transform="translate(8.000 0)">
+</style><g transform="translate(8.000 0)">
 <rect width="285.3333333333333" height="176" rx="14" fill="#0E1016"/>
 <g class="r" style="animation-delay:0.35s">
   <rect x="22" y="28" width="8" height="8" rx="2" fill="#95979D"/>
