@@ -1,17 +1,17 @@
 {
   "username": "shubham0919",
-  "generated_at": "2027-01-01T15:05:25Z",
+  "generated_at": "2027-01-02T13:51:46Z",
   "range": {
     "start": "2025-12-28",
-    "end": "2027-01-01"
+    "end": "2027-01-02"
   },
   "total_contributions": 1063,
   "active_days": 172,
   "avg_per_active_day": 6.2,
   "current_streak": {
-    "length": 3,
-    "start": "2026-12-29",
-    "end": "2026-12-31"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
     "length": 9,
@@ -1928,6 +1928,11 @@
     },
     {
       "date": "2027-01-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2027-01-02",
       "count": 0,
       "level": 0
     }
